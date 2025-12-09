@@ -27,5 +27,7 @@ Tecnologias Utilizadas<br>
  -JavaScript.<br>
 <br>
 👤 Autor<br>
-Seu Nome<br>
-GitHub: https://github.com/seu-usuario<br>
+Fernando Leonid<br>
+Youtube: https://www.youtube.com/@FernandoLeonid<br>
+<br>
+(Site baseado nos ensinamentos do Fernando Leonid)<br>
