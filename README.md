@@ -1,6 +1,5 @@
 # Calculadora
-projeto final modulo - Curso TI - The Highway - Calculadora
-Calculadora Simples 
+projeto final modulo - Curso TI - The Highway - Calculadora Simples 
 -
 Uma calculadora básica desenvolvida com HTML, CSS e JavaScript.
 Permite realizar operações matemáticas essenciais como soma, subtração, multiplicação e divisão, além de funções como limpar, backspace, inverter sinal e uso de decimal.
