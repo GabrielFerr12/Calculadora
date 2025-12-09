@@ -1,37 +1,31 @@
-# Calculadora
-projeto final modulo - Curso TI - The Highway - Calculadora Simples 
--
-Uma calculadora básica desenvolvida com HTML, CSS e JavaScript.
-Permite realizar operações matemáticas essenciais como soma, subtração, multiplicação e divisão, além de funções como limpar, backspace, inverter sinal e uso de decimal.
-
-Funcionalidades:
- -Adição
- -Subtração
- -Multiplicação
- -Divisão
- -Backspace
-
-Limpar display e limpar cálculo
- -Inverter sinal
- -Uso de vírgula como decimal
-Estrutura do Projeto
-
- ── index.html
- ── style.css
- ── calculadora.js
-
-Abra o arquivo index.html em qualquer navegador.
-Pronto! Sua calculadora estará funcionando.
-
-Tecnologias utilizadas:
- -HTML5 – Estrutura da página
-
- -CSS3 – Estilização da interface
-
- -JavaScript – Lógica e funcionalidades da calculadora
-
-👤 Autor
-Fernando Leonid
-Youtube: https://www.youtube.com/@FernandoLeonid
-
-(Site baseado nos ensinamentos do Fernando Leonid)
+# Calculadora<br>
+Projeto de uma calculadora simples desenvolvida utilizando HTML, CSS e JavaScript.<br>
+O objetivo é permitir ao usuário realizar operações matemáticas básicas de forma direta e funcional.<br>
+<br>
+Funcionalidades:<br>
+ -Soma;<br>
+ -Subtração;<br>
+ -Multiplicação;<br>
+ -Divisão;<br>
+ -Limpar display;<br>
+ -Limpar cálculo completo;<br>
+ -Backspace;<br>
+ -Inverter sinal;<br>
+ -Uso de decimal;<br>
+<br>
+Estrutura do Projeto:<br>
+ -index.html<br>
+ -style.css<br>
+ -calculadora.js<br>
+<br>
+Como Executar:<br>
+ -Abra o arquivo index.html em um navegador.<br>
+<br>
+Tecnologias Utilizadas<br>
+ -HTML;<br>
+ -CSS;<br>
+ -JavaScript.<br>
+<br>
+👤 Autor<br>
+Seu Nome<br>
+GitHub: https://github.com/seu-usuario<br>
